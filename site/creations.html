@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+            rel="preload"
+            href="fonts/atkinson-hyperlegible-regular.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="styles.css" />
+        <title>Creations · Alex Mandelshtam</title>
+    </head>
+    <body>
+        <h1>
+            <a href="index.html">mandel<span class="tld">.sh</span></a>
+        </h1>
+        <nav aria-label="Links">
+            <a href="https://github.com/alexmandelshtam" target="_blank"
+                >GitHub</a
+            >
+            <a
+                href="https://www.linkedin.com/in/alexmandelshtam/"
+                target="_blank"
+                >LinkedIn</a
+            >
+            <a href="creations.html" aria-current="page">Creations</a>
+        </nav>
+        <main>
+            <section class="photos">
+                <h2>Photos</h2>
+                <img
+                    src="images/bikes-1280.webp"
+                    srcset="
+                        images/bikes-640.webp   640w,
+                        images/bikes-1280.webp 1280w
+                    "
+                    sizes="(max-width: 640px) calc(100vw - 40px), 592px"
+                    alt="Two mountain bikes leaning on a wooden fence at a cliff-top overlook above a blue lake"
+                    width="1280"
+                    height="865"
+                    decoding="async"
+                    fetchpriority="high"
+                />
+                <img
+                    src="images/forest-1280.webp"
+                    srcset="
+                        images/forest-640.webp   640w,
+                        images/forest-1280.webp 1280w
+                    "
+                    sizes="(max-width: 640px) calc(100vw - 40px), 592px"
+                    alt="Sunlight filtering through a dense stand of tall, thin trees"
+                    width="1280"
+                    height="865"
+                    decoding="async"
+                    loading="lazy"
+                />
+                <img
+                    src="images/arch-1280.webp"
+                    srcset="
+                        images/arch-640.webp   640w,
+                        images/arch-1280.webp 1280w
+                    "
+                    sizes="(max-width: 640px) calc(100vw - 40px), 592px"
+                    alt="A sandstone arch jutting into turquoise water, framed by a curved branch, with kayakers and tour boats below"
+                    width="1280"
+                    height="865"
+                    decoding="async"
+                    loading="lazy"
+                />
+                <img
+                    src="images/rock-tree-1280.webp"
+                    srcset="
+                        images/rock-tree-640.webp   640w,
+                        images/rock-tree-1280.webp 1280w
+                    "
+                    sizes="(max-width: 640px) calc(100vw - 40px), 592px"
+                    alt="A lone tree growing on top of a sandstone pillar, with a light leak glowing orange along the right edge of the frame"
+                    width="1280"
+                    height="865"
+                    decoding="async"
+                    loading="lazy"
+                />
+            </section>
+        </main>
+    </body>
+</html>

@@ -111,6 +111,8 @@ h6 {
 :root {
     --bg: #fafafa;
     --text: #333;
+    --muted: #6b6b6b;
+    --rule: #e6e6e6;
     --accent: #c6a0f6;
     --accent-strong: #8839ef;
     --measure: 640px;
@@ -182,7 +184,37 @@ nav a {
     width: 100%;
     height: auto;
     margin-top: 32px;
-    border-radius: 4px;
+}
+
+h2 {
+    font-size: 1.1em;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Wordmark links home on inner pages */
+h1 a {
+    color: inherit;
+    text-decoration: none;
+    background: none;
+}
+
+nav a[aria-current="page"] {
+    color: var(--text);
+}
+
+.photos {
+    display: grid;
+    gap: 24px;
+}
+
+.photos h2 {
+    margin-bottom: -12px;
+}
+
+.photos img {
+    width: 100%;
+    height: auto;
 }
 
 p + p {
