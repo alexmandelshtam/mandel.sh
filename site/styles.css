@@ -178,6 +178,13 @@ nav a {
     }
 }
 
+.photo {
+    width: 100%;
+    height: auto;
+    margin-top: 32px;
+    border-radius: 4px;
+}
+
 p + p {
     margin-top: 1em;
 }
