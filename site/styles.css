@@ -73,3 +73,74 @@ h6 {
 #__next {
     isolation: isolate;
 }
+
+/* ---------- Site ---------- */
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/atkinson-hyperlegible-regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/atkinson-hyperlegible-italic.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("fonts/atkinson-hyperlegible-bold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("fonts/atkinson-hyperlegible-bold-italic.woff2") format("woff2");
+}
+
+:root {
+    --bg: #fafafa;
+    --text: #333;
+    --measure: 640px;
+}
+
+body {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    font-family:
+        "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+h1 {
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    margin-bottom: 32px;
+}
+
+p + p {
+    margin-top: 1em;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 32px 20px 48px;
+        font-size: 15px;
+    }
+}
