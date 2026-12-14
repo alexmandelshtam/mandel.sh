@@ -111,6 +111,8 @@ h6 {
 :root {
     --bg: #fafafa;
     --text: #333;
+    --accent: #c6a0f6;
+    --accent-strong: #8839ef;
     --measure: 640px;
 }
 
@@ -131,7 +133,49 @@ h1 {
     font-size: 26px;
     font-weight: 400;
     letter-spacing: 0.5px;
-    margin-bottom: 32px;
+    margin-bottom: 10px;
+}
+
+/* Highlighter stroke behind the ".sh" of the wordmark */
+h1 .tld {
+    padding: 0 3px;
+    margin-left: 1px;
+    background: linear-gradient(transparent 55%, var(--accent) 55% 92%, transparent 92%);
+}
+
+a {
+    color: var(--accent-strong);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    background: linear-gradient(var(--accent), var(--accent)) no-repeat 0 90% / 0 38%;
+    transition:
+        background-size 0.2s ease,
+        color 0.2s ease;
+}
+
+/* Same highlighter stroke as the wordmark, drawn in on hover */
+a:hover,
+a:focus-visible {
+    color: var(--text);
+    background-size: 100% 38%;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin-bottom: 36px;
+    font-size: 0.95em;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a {
+        transition: none;
+    }
 }
 
 p + p {
