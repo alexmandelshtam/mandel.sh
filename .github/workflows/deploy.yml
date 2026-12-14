@@ -10,3 +10,5 @@ jobs:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: us-east-1
       - run: aws s3 sync ./site s3://mandel.sh --delete
+      - run: aws cloudfront create-invalidation --distribution-id E2YECHNYI2BX0I --paths "/*"
+      
